@@ -1,5 +1,9 @@
 # The Glasshouse at Dusk
 
+[![make.fun · best-point-and-click-game-20261206-2000](https://make.fun/badge/best-point-and-click-game-20261206-2000.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000?utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000)
+[![rank](https://make.fun/badge/best-point-and-click-game-20261206-2000/labibhanafi/best-point-and-click-game-20261206-2000-entry/rank.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000)
+[![reward](https://make.fun/badge/best-point-and-click-game-20261206-2000/labibhanafi/best-point-and-click-game-20261206-2000-entry/reward.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000?utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000)
+
 [![GitHub repo](https://img.shields.io/badge/GitHub-labibhanafi%2Fbest--point--and--click--game--20261206--2000--entry-181717?logo=github)](https://github.com/labibhanafi/best-point-and-click-game-20261206-2000-entry)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 [![make.fun bounty](https://img.shields.io/badge/make.fun-best%20point%20and%20click%20game-orange)](https://make.fun/c/best-point-and-click-game-20261206-2000)
